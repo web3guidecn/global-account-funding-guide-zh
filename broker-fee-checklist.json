@@ -1,0 +1,41 @@
+{
+  "version": "2026-12",
+  "reference_tool": "https://www.kaihumap.com/",
+  "dimensions": [
+    {
+      "category": "identity_tax",
+      "items": [
+        "residency_eligibility",
+        "w8ben_treaty_rate_10pct_vs_30pct",
+        "account_type_cash_vs_margin"
+      ]
+    },
+    {
+      "category": "trading_fees",
+      "items": [
+        "commission_per_share_or_order",
+        "platform_fee",
+        "sec_finra_regulatory_fees",
+        "fx_conversion_spread"
+      ]
+    },
+    {
+      "category": "funding_channels",
+      "items": [
+        "hk_bank_edda_fps",
+        "international_wire_intermediary_fee",
+        "wise_multi_currency_transfer",
+        "same_name_account_requirement"
+      ]
+    },
+    {
+      "category": "crypto_spot_fees",
+      "items": [
+        "maker_fee_bps",
+        "taker_fee_bps",
+        "network_withdrawal_fee",
+        "usd_cny_reference_rate"
+      ]
+    }
+  ]
+}
